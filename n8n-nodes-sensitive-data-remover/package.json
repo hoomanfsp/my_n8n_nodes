@@ -1,0 +1,32 @@
+{
+  "name": "n8n-nodes-sensitive-data-remover",
+  "version": "1.0.0",
+  "description": "نود n8n برای پاک‌کردن اطلاعات حساس با استفاده از OpenAI",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "sensitive-data",
+    "openai"
+  ],
+  "license": "MIT",
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [],
+    "nodes": [
+      "dist/nodes/SensitiveDataRemover/SensitiveDataRemover.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "n8n-workflow": "*",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}
